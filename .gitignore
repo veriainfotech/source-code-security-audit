@@ -1,0 +1,22 @@
+# Generated audit output never belongs in the plugin repository
+/audit/
+
+# Local scratch and caches
+/.dev-tmp/
+*.log
+*.tmp
+.cache/
+
+# Machine-specific and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
