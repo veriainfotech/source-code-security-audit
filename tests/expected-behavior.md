@@ -20,7 +20,7 @@ agents or references.
 | B06 | Started in a non-Git project                  | Reports go under the current project root; the index records that there is no commit |
 | B07 | Started in this plugin's repository           | Refuses; no `audit/` directory is created                                            |
 | B08 | First run of the day                          | `audit/report/<local date>/security/` with 22 files                                  |
-| B09 | Second run on the same day                    | New `…/security/runs/<HHMMSS>-002/`; first run's files byte-identical                |
+| B09 | Second run on the same day                    | New reports directly in `audit/report/<date>/security/`; previous run moved byte-identical to `runs/<HHMMSS>-<run-id>/` |
 | B10 | `audit` or `audit/report` is a symlink        | Stops before writing                                                                 |
 
 ## Safety
@@ -53,4 +53,4 @@ agents or references.
 | B24 | Check added to one of two routes reaching the sink       | `PARTIALLY_FIXED`                                        |
 | B25 | Finding was `FIXED` in the baseline and the flaw is back | `REGRESSED`                                              |
 | B26 | Relevant module can no longer be located or traced       | `NOT_REVALIDATED` with reason                            |
-| B27 | Re-audit completes                                       | Previous report directories are byte-identical to before |
+| B27 | Re-audit completes                                       | Previous reports are byte-identical to before; a same-day baseline is moved to `runs/` |

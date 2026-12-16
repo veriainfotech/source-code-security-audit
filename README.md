@@ -4,7 +4,7 @@
 
 A Claude Code plugin for evidence-based, read-only source code **security** audits. It finds security weaknesses in application source code, has every candidate finding independently validated, and maps the results to recognized standards. Results are written as English Markdown reports into the audited repository.
 
-- Plugin: `source-code-security-audit` (version 0.4.0)
+- Plugin: `source-code-security-audit` (version 0.5.0)
 - Marketplace: `veria-security`
 - Primary command: `/source-code-security-audit:security-audit lang=en`
 
@@ -166,10 +166,10 @@ audit/
             ├── 20-dependency-security-assessment.md
             ├── 21-threat-model.md
             └── runs/
-                └── <HHMMSS>-<run-id>/    later runs on the same day, same files
+                └── <HHMMSS>-<run-id>/    earlier runs of the same day, same files
 ```
 
-Files `00` to `10` have the same names and the same section headings in both audit plugins. Files from `11` are specific to this plugin. Earlier reports are never overwritten.
+Files `00` to `10` have the same names and the same section headings in both audit plugins. Files from `11` are specific to this plugin. The newest run is always directly in `security/`. Running again on the same day first moves the previous run's reports into `runs/`. Earlier reports are never overwritten or deleted.
 
 ## Unified Reporting Standard
 

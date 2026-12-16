@@ -20,6 +20,7 @@
       "id": "php-sqli",
       "fixture": "php-orders",
       "args": "",
+      "preexisting_report": true,
       "expect": [
         {
           "name": "SQL injection in orders.php",
