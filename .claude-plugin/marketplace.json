@@ -1,0 +1,14 @@
+{
+  "name": "voltan-security",
+  "description": "Application source code security auditing tools for Claude Code",
+  "owner": {
+    "name": "voltan"
+  },
+  "plugins": [
+    {
+      "name": "source-code-security-audit",
+      "source": "./",
+      "description": "Evidence-based, read-only security audits for PHP, Node.js, and web application source code, aligned with OWASP, ISO/IEC 27000, NIST, and CIS standards."
+    }
+  ]
+}
