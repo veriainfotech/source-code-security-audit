@@ -1,19 +1,18 @@
 {
   "name": "source-code-security-audit",
   "displayName": "Source Code Security Audit",
-  "version": "0.2.0",
-  "description": "Evidence-based application source code security audit and re-audit for PHP, Node.js, JavaScript/TypeScript and web applications, with validated findings and Markdown reports mapped to OWASP, ISO/IEC 27000, NIST and CIS. Source code only: no infrastructure scanning, no exploitation.",
+  "version": "0.4.0",
+  "description": "Evidence-based, read-only source code security audit and re-audit for PHP, Node.js and web applications, with validated findings and unified English Markdown reports.",
   "author": {
-    "name": "source-code-security-audit contributors"
+    "name": "veria"
   },
   "keywords": [
+    "audit",
     "security",
     "appsec",
-    "code-audit",
+    "owasp",
     "php",
     "nodejs",
-    "typescript",
-    "owasp",
-    "asvs"
+    "typescript"
   ]
 }

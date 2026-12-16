@@ -1,0 +1,1 @@
+{ "name": "acme/tiny-shop", "require": { "php": ">=8.2" } }

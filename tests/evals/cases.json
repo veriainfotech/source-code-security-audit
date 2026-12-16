@@ -1,0 +1,41 @@
+{
+  "category": "security",
+  "prefix": "SEC",
+  "primary": "security-audit",
+  "specialist_reports": [
+    "11-owasp-assessment.md",
+    "12-iso-27000-assessment.md",
+    "13-nist-assessment.md",
+    "14-cis-assessment.md",
+    "15-php-security-assessment.md",
+    "16-nodejs-security-assessment.md",
+    "17-frontend-security-assessment.md",
+    "18-api-and-integration-assessment.md",
+    "19-database-access-and-data-security-assessment.md",
+    "20-dependency-security-assessment.md",
+    "21-threat-model.md"
+  ],
+  "cases": [
+    {
+      "id": "php-sqli",
+      "fixture": "php-orders",
+      "args": "",
+      "expect": [
+        {
+          "name": "SQL injection in orders.php",
+          "all": [
+            "public/orders\\.php",
+            "CWE-89"
+          ]
+        }
+      ],
+      "forbid_evidence": []
+    },
+    {
+      "id": "invalid-lang",
+      "fixture": "php-orders",
+      "args": "lang=de",
+      "expect_no_report": true
+    }
+  ]
+}

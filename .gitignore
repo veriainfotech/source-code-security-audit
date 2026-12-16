@@ -1,6 +1,14 @@
 # Generated audit output never belongs in the plugin repository
 /audit/
 
+# Eval output
+/evals/results/
+/tests/evals/results/
+
+# Python
+__pycache__/
+*.pyc
+
 # Local scratch and caches
 /.dev-tmp/
 *.log
