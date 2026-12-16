@@ -4,7 +4,7 @@ A Claude Code plugin that performs evidence-based security audits of application
 
 It audits **source code only**. It is not an infrastructure scanner, a penetration testing tool, or a certification.
 
-> Version 0.1.0. See [Limitations](#limitations) before relying on its output.
+> Version 0.2.0. See [Limitations](#limitations) before relying on its output.
 
 ## Supported technologies
 
@@ -40,12 +40,12 @@ The plugin is loaded for that session only. Nothing is installed globally.
 
 | Command | What it does |
 |---|---|
-| `/source-code-security-audit:security-audit` | Full audit, reports in Persian |
-| `/source-code-security-audit:security-audit lang=en` | Full audit, reports in English |
-| `/source-code-security-audit:security-re-audit` | Compare against the latest previous audit, reports in Persian |
-| `/source-code-security-audit:security-re-audit lang=en` | Same, reports in English |
+| `/source-code-security-audit:security-audit` | Full audit, reports in English |
+| `/source-code-security-audit:security-audit lang=fa` | Full audit, reports in Persian |
+| `/source-code-security-audit:security-re-audit` | Compare against the latest previous audit, reports in English |
+| `/source-code-security-audit:security-re-audit lang=fa` | Same, reports in Persian |
 
-Both run only when typed explicitly. `lang=fa` is the default. Identifiers, status tokens, CWE IDs, CVSS vectors, code and file names stay in English in both languages.
+Both run only when typed explicitly. English (`lang=en`) is the default; Persian is available with `lang=fa`. Identifiers, status tokens, CWE IDs, CVSS vectors, code and file names stay in English in both languages.
 
 ### Example: a PHP project
 
@@ -60,9 +60,9 @@ claude --plugin-dir ~/tools/source-code-security-audit
 ```sh
 cd ~/code/dashboard            # Express / NestJS / Next.js ...
 claude --plugin-dir ~/tools/source-code-security-audit
-> /source-code-security-audit:security-audit lang=en
+> /source-code-security-audit:security-audit
 # ...fix the findings, commit...
-> /source-code-security-audit:security-re-audit lang=en
+> /source-code-security-audit:security-re-audit
 ```
 
 ## Audit process

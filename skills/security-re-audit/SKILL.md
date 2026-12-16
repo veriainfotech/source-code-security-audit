@@ -1,6 +1,6 @@
 ---
 description: Re-audit the current application's source code against its most recent security audit report, verifying fixes, regressions and new vulnerabilities, and write a new set of reports. Explicit invocation only.
-argument-hint: "[lang=fa|lang=en]"
+argument-hint: "[lang=en|lang=fa]"
 disable-model-invocation: true
 allowed-tools:
   - Read(/${CLAUDE_PLUGIN_ROOT}/references/**)
@@ -40,7 +40,7 @@ The same as an initial audit:
 
 ## Step 0 — Arguments
 
-The only supported option is `lang=fa` or `lang=en`; default `fa`. Stop with usage help on anything else. Previous reports may be in either language; status tokens and IDs are language-independent.
+The only supported option is `lang=en` or `lang=fa`; default `en` (English). `fa` is Persian. Stop with usage help on anything else. Previous reports may be in either language; status tokens and IDs are language-independent.
 
 ## Step 1 — Resolve the target and find the baseline
 

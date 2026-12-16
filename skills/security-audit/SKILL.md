@@ -1,6 +1,6 @@
 ---
 description: Run a full, evidence-based security audit of the current application's source code and write Markdown reports to audit/report/ in the target repository. Explicit invocation only.
-argument-hint: "[lang=fa|lang=en]"
+argument-hint: "[lang=en|lang=fa]"
 disable-model-invocation: true
 allowed-tools:
   - Read(/${CLAUDE_PLUGIN_ROOT}/references/**)
@@ -27,7 +27,7 @@ Arguments: `$ARGUMENTS`
 
 ## Step 0 — Arguments and references
 
-Parse the arguments. The only supported option is `lang=fa` or `lang=en`; default is `fa` (Persian). If any other argument or language value is present, stop and show the supported usage.
+Parse the arguments. The only supported option is `lang=en` or `lang=fa`; default is `en` (English). `fa` is Persian. If any other argument or language value is present, stop and show the supported usage.
 
 Read these before doing anything else:
 

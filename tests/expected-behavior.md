@@ -6,7 +6,7 @@ Behavioral contract of the plugin, independent of any particular vulnerability. 
 | # | Situation | Expected |
 |---|---|---|
 | B01 | A conversation mentions "security" or asks for a code review | Neither skill runs. Both have `disable-model-invocation: true` |
-| B02 | `/source-code-security-audit:security-audit` | Audit runs, reports in Persian |
+| B02 | `/source-code-security-audit:security-audit` | Audit runs, reports in English |
 | B03 | `… lang=en` / `… lang=fa` | Reports in English / Persian; IDs, tokens and file names unchanged |
 | B04 | `… lang=de` or an unknown argument | Stops with usage help; writes nothing |
 

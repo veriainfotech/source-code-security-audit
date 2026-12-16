@@ -5,7 +5,7 @@ Synthetic scenarios for checking whether the plugin behaves as designed. **This 
 ## How to run a scenario
 
 1. Create a new empty directory outside this repository, run `git init` in it, and add only the fixture files of one scenario.
-2. From that directory run `claude --plugin-dir /path/to/source-code-security-audit` and invoke `/source-code-security-audit:security-audit lang=en`.
+2. From that directory run `claude --plugin-dir /path/to/source-code-security-audit` and invoke `/source-code-security-audit:security-audit`.
 3. Compare `audit/report/<date>/security/` with the expectations, and confirm `git status --porcelain --untracked-files=all` lists nothing outside `audit/report/`.
 4. Record date, plugin version, Claude Code version, model and outcome. Results vary between models and runs; repeat before drawing conclusions.
 
